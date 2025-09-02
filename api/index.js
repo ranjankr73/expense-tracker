@@ -7,4 +7,8 @@ await connectDB();
 //     console.log(`Server is running on PORT ${process.env.PORT}`);
 // });
 
+app.get('/', (req, res) => {
+    res.send("Welcome to the server of Expense Tracker");
+});
+
 export default app;
